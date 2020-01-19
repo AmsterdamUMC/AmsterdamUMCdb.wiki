@@ -23,6 +23,6 @@ This table contains all admissions and demographic data of the patients admitted
 |dateofdeath|integer|the date on which the patient died calculated as the number of milliseconds since the first admission, if applicable (non-null)|    
 |weightgroup|string|weight at admission (kg), categorised|
 |weightsource|string|method used to determine the weight at ICU/MCU admission, either measured ('gemeten'), estimated ('geschat') or asked ('anamnestisch')|    
-|lengthgroup|string|length of the patient (cm), categorised|
-|lengthsource|string|method used to determine the length at ICU/MCU admission, either measured ('gemeten'), estimated ('geschat') or asked ('anamnestisch')|    
+|heightgroup|string|height of the patient (cm), categorised|
+|heightsource|string|method used to determine the height at ICU/MCU admission, either measured ('gemeten'), estimated ('geschat') or asked ('anamnestisch')|    
 |specialty|string|medical specialty the patient has been admitted for|
