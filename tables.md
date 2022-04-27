@@ -1,4 +1,5 @@
 # Available tables
+
 |Table name|Description|
 |:---|:---|
 |[admissions](admissions)|admissions and demographic data of the patients admitted to the ICU or MCU|

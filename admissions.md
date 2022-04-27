@@ -1,7 +1,10 @@
 # <a id='admissions'></a>admissions table
-This table contains all admissions and demographic data of the patients admitted to the intensive care unit (ICU, Dutch abbreviation: IC) or medium care unit (MCU, high dependency unit, Dutch abbreviation: MC).
 
-**Note**: reason for admission can be found by examining the Apache II or IV diagnostic categories from the [listitems](listitems) table.
+This table contains all admissions and demographic data of the patients admitted to the intensive care unit (ICU, Dutch
+abbreviation: IC) or medium care unit (MCU, high dependency unit, Dutch abbreviation: MC).
+
+**Note**: reason for admission can be found by examining the Apache II or IV diagnostic categories from
+the [listitems](listitems) table.
 
 ## Fields
 

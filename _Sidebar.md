@@ -1,10 +1,11 @@
 # [Welcome](home)
 
-# [Requesting access to the data](Requesting-access-to-the-data)
+# [Requesting access to the data](request-access)
 
-# [Setup AmsterdamUMCdb](Setup-AmsterdamUMCdb)
+# [Setup AmsterdamUMCdb](setup)
+# [AmsterdamUMCdb on Google BigQuery](bigquery)
 
-# [Tables](Tables)
+# [Tables](tables)
 
 ## [admissions](admissions)
 

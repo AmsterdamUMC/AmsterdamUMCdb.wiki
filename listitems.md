@@ -1,5 +1,8 @@
 # <a id='listitems'></a>listitems table
-The *listitems* table contains all categorical observations, e.g. based on a selection from a list, like type of heart rhytm, ventilatory mode, etc. All items have an associated admissionid from the [admissions](admissions#admissions) table.
+
+The *listitems* table contains all categorical observations, e.g. based on a selection from a list, like type of heart
+rhytm, ventilatory mode, etc. All items have an associated admissionid from the [admissions](admissions#admissions)
+table.
 
 This table also contains the reason for ICU admission, according to the APACHE II or IV diagnostic codes.
 

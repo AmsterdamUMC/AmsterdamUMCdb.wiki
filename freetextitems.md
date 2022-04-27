@@ -1,5 +1,8 @@
 # <a id='freetextitems'></a>freetextitems table
-The *freetextitems* table contains all observations, including laboratory results, that store text (non-numeric) data. Personal data, including references to hospital staff have been removed. All items have an associated admissionid from the [admissions](admissions#admissions) table.
+
+The *freetextitems* table contains all observations, including laboratory results, that store text (non-numeric) data.
+Personal data, including references to hospital staff have been removed. All items have an associated admissionid from
+the [admissions](admissions#admissions) table.
 
 ## Fields
 
