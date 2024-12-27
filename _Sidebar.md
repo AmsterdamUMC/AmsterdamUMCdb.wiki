@@ -1,4 +1,4 @@
-# [Welc1ome](home)
+# [Welcome](home)
 
 # [Requesting access to the data](request-access)
 
